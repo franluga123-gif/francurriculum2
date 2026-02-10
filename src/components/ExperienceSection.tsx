@@ -39,6 +39,14 @@ const experiences: Experience[] = [
     ],
   },
   {
+    company: "Hiper Senna",
+    period: "2024 – 2025",
+    roles: ["Assistente Financeiro"],
+    tasks: [
+      "Rotinas financeiras e administrativas",
+    ],
+  },
+  {
     company: "Escrimat",
     period: "2024",
     roles: ["Assistente Administrativa"],
