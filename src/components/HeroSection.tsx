@@ -32,22 +32,6 @@ const HeroSection = () => {
               Profissional organizada, ética e comprometida, com ampla experiência em rotinas administrativas, financeiras e atendimento ao público com excelência.
             </p>
 
-            <div className="flex flex-wrap gap-3 mb-8">
-              <a
-                href="#contato"
-                className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-lg font-medium text-sm transition-all duration-300 hover:opacity-90 hover:shadow-lg"
-              >
-                <Mail className="w-4 h-4" />
-                Contato
-              </a>
-              <a
-                href="#contato"
-                className="inline-flex items-center gap-2 border border-primary text-primary px-6 py-3 rounded-lg font-medium text-sm transition-all duration-300 hover:bg-primary hover:text-primary-foreground"
-              >
-                <Download className="w-4 h-4" />
-                Baixar Currículo
-              </a>
-            </div>
 
             <div className="flex flex-col gap-2 text-sm text-muted-foreground">
               <span className="inline-flex items-center gap-2">
